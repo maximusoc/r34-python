@@ -4820,7 +4820,10 @@
     "booru_tags": "asuna_(blue_archive) blue_archive 1girl light_brown_hair blue_eyes hair_over_one_eye long_hair hair_ribbon blue_ribbon large_breasts underboob sideboob slingshot_swimsuit slingshot breasts_out nipples standing kiss 1boy hetero french_kiss faceless_male from_side lifting_person carrying carrying_person hug blush looking_at_viewer",
     "da_tags": "asuna, blue_archive, swordartonline, asunaswordartonline, blue_archive_fanart, sao, anime, sword, fanart, bluearchive, yuukiasuna, fanartdigital, digital, art, asunayuuki, animemangagirl, yuuki, online, animegirl, digitalart",
     "x_hashtags": "#Asuna, #BlueArchive, #FanArt",
-    "da_stash_id": null
+    "da_stash_id": null,
+    "failed": true,
+    "failed_at": "2026-11-29T13:10:27.687864+00:00",
+    "error": "Site rejected the upload (error/duplicate/unknown)"
   },
   {
     "filename": "ComfyUI_upscale_00705_.png",
