@@ -4715,7 +4715,10 @@
     "booru_tags": "turanga_leela futurama 1girl purple_hair long_hair ponytail black_eyes one-eyed cyclops lipstick tank_top white_top sleeveless black_pants pants breasts_out clothes_lift hands_on_own_breasts covering_breasts standing blush embarrassed looking_at_viewer",
     "da_tags": "futurama, leela, turangaleela, turanga_leela, bender, fry, futuramaleela, futuramafanart, leelaturanga, leelafuturama, fanart, turanga, cartoon, digitalart, futurama_leela, futurama_fanart, space, leela_turanga, zoidberg, futuramaturangaleela",
     "x_hashtags": "#TurangaLeela, #Futurama, #FanArt",
-    "da_stash_id": "2400752251167877"
+    "da_stash_id": "2400752251167877",
+    "failed": true,
+    "failed_at": "2026-11-29T08:19:10.412750+00:00",
+    "error": "Site rejected the upload (error/duplicate/unknown)"
   },
   {
     "filename": "ComfyUI_upscale_00581_.png",
