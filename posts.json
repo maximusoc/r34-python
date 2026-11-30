@@ -5405,7 +5405,10 @@
     "booru_tags": "princess_peach super_mario_bros. mario_(series) 1girl blonde_hair blue_eyes large_breasts long_hair earrings crown animal_ears animal_feet animal_hands animal_print bikini elbow_gloves fake_animal_ears fake_tail fur-trimmed_gloves fur-trimmed_thighhighs fur_collar fur_trim gloves paw_gloves paw_pose print_bikini print_gloves print_thighhighs tail thighhighs tiger_ears tiger_paws tiger_print tiger_tail yellow_bikini yellow_gloves yellow_thighhighs standing leg_up standing_split standing_on_one_leg holding_own_leg holding_leg smile looking_at_viewer blush",
     "da_tags": "nintendo, supermario, super_mario_bros, princess_peach, supermariobros, super_mario, mario, princesspeach, marionintendo, supermariofanart, nintendofanart, mario_nintendo, mariofanart, mariobros, peach, peachprincess, princesspeachfanart, princess, princesspeachnintendo, peachtoadstool",
     "x_hashtags": "#PrincessPeach, #SuperMario, #FanArt",
-    "da_stash_id": "7501716162815896"
+    "da_stash_id": "7501716162815896",
+    "failed": true,
+    "failed_at": "2026-11-30T14:42:13.410953+00:00",
+    "error": "Site rejected the upload (error/duplicate/unknown)"
   },
   {
     "filename": "ComfyUI_upscale_00604_.png",
