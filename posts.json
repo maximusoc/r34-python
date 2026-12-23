@@ -39,7 +39,10 @@
     "booru_tags": "tsunade naruto_(series) tsunade_(naruto) 1girl large_breasts naruto_shippuden blonde_hair facial_mark forehead_mark brown_eyes long_hair huge_breasts gray_kimono kimono sash cleavage breasts_out nipples pussy standing leg_up standing_split standing_on_one_leg arm_support blush embarrassed looking_at_viewer full-face_blush solo",
     "da_tags": "naruto, narutoshippuden, tsunade, fanart, anime, tsunadenaruto, narutouzumaki, digitalart, fanartdigital, narutofanart, tsunadehokage, sakura, sasuke, tsunadefanart, animefanart, tsunadesenju, tsunadeboobs, narutoshippuuden, manga, sakuraharuno",
     "x_hashtags": "#Tsunade, #Naruto, #FanArt",
-    "stash_id": 1062661154850501
+    "stash_id": 1062661154850501,
+    "failed": true,
+    "failed_at": "2026-12-23T18:37:59.744206+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00261_(1).png",
