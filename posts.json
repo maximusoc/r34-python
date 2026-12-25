@@ -204,7 +204,10 @@
     "booru_tags": "atom_eve invincible 1girl long_hair ginger_hair orange_hair green_eyes large_breasts white_micro_bikini string_panties eyepatch_bikini skindentation white_thighhighs embarrassed blush open_mouth wavy_mouth double_V contrapposto looking_to_the_side stage_lights auction stage dim_lighting from_below dutch_angle",
     "da_tags": "invincible, invinciblefanart, atom_eve, invinciblecomic, atomevefanart, fanart, atomeve, superhero, digitalart, atomeveinvincible, invincibleshow, omniman, digitalillustration, imagecomics, fanartdigital, digitaldrawing, invinciblecomics, superheroine, markgrayson, invincibleonprime",
     "x_hashtags": "#AtomEve, #Invincible, #FanArt",
-    "stash_id": 5504466747357650
+    "stash_id": 5504466747357650,
+    "failed": true,
+    "failed_at": "2026-12-25T13:38:11.912992+00:00",
+    "error": "Site rejected the upload (error/duplicate/unknown)"
   },
   {
     "filename": "ComfyUI_upscale_00274_(1).png",
