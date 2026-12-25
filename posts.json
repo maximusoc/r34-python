@@ -159,7 +159,10 @@
     "booru_tags": "delia_ketchum_(pokemon) pokemon 1girl large_breasts brown_hair brown_eyes parted_bangs ahoge low_ponytail christmas_lingerie santa_hat fur_trim white_thighhighs santa_dress red_dress bottomless pussy lying on_side fetal_position full_body from_above leg_up holding_leg holding confused looking_at_viewer parted_lips blush shy head_tilt solo",
     "da_tags": "pokemon, pokemonfanart, delia_ketchum, deliaketchum, pokemontrainer, fanart, delia_ketchum_pokemon, deliaketchumpokemon, delia, pokemonnintendo, pokemonanime, nintendo, anime, pikachu, ashketchum, animegirl, digitalart, pokemonsunandmoon, photoshop, pokemongo",
     "x_hashtags": "#DeliaKetchum, #Pokemon, #FanArt",
-    "stash_id": 1185528388510484
+    "stash_id": 1185528388510484,
+    "failed": true,
+    "failed_at": "2026-12-25T09:38:19.339551+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00271_(1).png",
