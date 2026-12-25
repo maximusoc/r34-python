@@ -114,7 +114,10 @@
     "booru_tags": "ann_possible 1girl kim_possible large_breasts orange_hair blue_eyes short_hair mature_female lingerie lace_panties thighhighs garter_belt panties topless nipples hands_on_own_ass ass ass_focus spread_ass lying on_back full_body legs_up spread_legs feet soles angry v-shaped_eyebrows looking_at_viewer blush solo",
     "da_tags": "kimpossible, kim_possible, kimpossiblefanart, disney, kimpossibledisney, ann_possible, fanart, annpossible, kim, digitalartwork, disneyfanart, fanartdigital, disneychannel, digitalart, kimpossibledisneychannel, digitalillustration, shego, shegokimpossible, possible, shego_kim_possible",
     "x_hashtags": "#AnnPossible, #KimPossible, #FanArt",
-    "stash_id": 4345424906140310
+    "stash_id": 4345424906140310,
+    "failed": true,
+    "failed_at": "2026-12-25T01:38:15.996877+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00264_(1).png",
