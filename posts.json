@@ -174,7 +174,10 @@
     "booru_tags": "yor_briar spy_x_family yor_forger large_breasts red_eyes black_hair long_hair sidelocks hairband earrings lace_trim spaghetti_straps babydoll sheer see-through nude naked pussy topless nipples 1girl 2boys double_handjob handjob multiple_boys group_sex hetero penis testicles faceless_male full_body lying on_side tongue_out smile looking_at_viewer blush",
     "da_tags": "spy_family, spyxfamily, spy_x_family, yorforger, anyaforger, loidforger, spyxfamilyfanart, fanart, anime, yor_forger, spyfamily, anya, spyxfamilyanya, fanartdigital, digitalart, illustration, yor, assassin, spyxfamily_yor, yorforgerspyxfamily",
     "x_hashtags": "#YorBrair, #SpyXFamily, #FanArt",
-    "stash_id": 4169875381847775
+    "stash_id": 4169875381847775,
+    "failed": true,
+    "failed_at": "2026-12-25T12:38:13.226145+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00010_(1).png",
