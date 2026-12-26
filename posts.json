@@ -249,7 +249,10 @@
     "booru_tags": "boa_hancock one_piece black_hair long_hair blue_eyes earrings snake_earrings 1girl large_breasts solo harem_outfit dancer mouth_veil arabian_clothes see-through_veil veil leaning_forward kneeling on_ground full_body view_from_front arm_support smile see-through_clothes nipples blush looking_at_viewer outdoors forest night shiny_skin wet wet_hair thick_thighs",
     "da_tags": "onepiecefanart, onepiece, one_piece, boa_hancock, boahancockonepiece, boahancock, onepieceanime, boahancockfanart, animemangagirl, boahancocksexy, onepiecemanga, anime, nami, digitalart, animegirl, boahancockfromonepiece, animedrawing, onepieceswimsuit, fanart, onepiecenami",
     "x_hashtags": "#BoaHancock, #OnePiece, #FanArt",
-    "stash_id": 2453747820440778
+    "stash_id": 2453747820440778,
+    "failed": true,
+    "failed_at": "2026-12-26T03:08:07.819518+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00273_(1).png",
