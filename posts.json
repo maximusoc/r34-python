@@ -234,7 +234,10 @@
     "booru_tags": "chel_(the_road_to_el_dorado) chel the_road_to_el_dor 1girl large_breasts black_hair brown_eyes earrings dark_skin dark-skinned_female long_hair lingerie thighhighs garter_belt nude naked pussy topless nipples lying on_back from_above arms_up armpits wink one-eye_closed blush smile parted_lips head_tilt solo",
     "da_tags": "chel, theroadtoeldorado, dreamworks, chel_el_dorado, fanart, the_road_to_el_dorado, eldorado, digitalart, cheleldorado, roadtoeldorado, theroadtoeldoradochel, pinup, dreamworksanimation, characterdesign, fanartdigital, illustration, procreate, pinupgirl, animation, cartoon",
     "x_hashtags": "#Chel, #RoadToElDorado, #FanArt",
-    "stash_id": 6050141381130380
+    "stash_id": 6050141381130380,
+    "failed": true,
+    "failed_at": "2026-12-26T01:08:27.498059+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00013_(1).png",
