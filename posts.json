@@ -264,7 +264,10 @@
     "booru_tags": "delia_ketchum_(pokemon) pokemon 1girl large_breasts brown_hair brown_eyes parted_bangs ahoge low_ponytail burlesque lace_panties fishnets opera_gloves feather_boa garter_belt pasties tassel_pasties corset clothes_pull no_panties clothes_lift breasts_out nipples pussy standing sex hetero 1boy standing_sex standing_split faceless_male anal hug hug_from_behind open_mouth blush moaning heavy_breath looking_at_viewer one-eye_closed",
     "da_tags": "pokemon, pokemonfanart, delia_ketchum, deliaketchum, pokemontrainer, fanart, delia_ketchum_pokemon, deliaketchumpokemon, delia, pokemonnintendo, pokemonanime, nintendo, anime, pikachu, ashketchum, animegirl, digitalart, pokemonsunandmoon, photoshop, pokemongo",
     "x_hashtags": "#DeliaKetchum, #Pokemon, #FanArt",
-    "stash_id": 2427193439822376
+    "stash_id": 2427193439822376,
+    "failed": true,
+    "failed_at": "2026-12-26T05:38:10.504740+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00014_(1).png",
