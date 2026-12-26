@@ -279,7 +279,10 @@
     "booru_tags": "rias_gremory high_school_dxd 1girl large_breasts red_hair blue_eyes sidelocks long_hair ahoge bunnysuit playboy_bunny rabbit_ears wrist_cuffs pantyhose black_bowtie lying on_side ass ass_focus hand_on_own_ass drunk heavy_blush looking_at_viewer light_smile parted_lips heart-shaped_pupils symbol_shaped_pupils solo",
     "da_tags": "highschooldxd, rias_gremory, riasgremory, high_school_dxd, riasgremoryhighschooldxd, anime, animegirl, rias, animefanart, dxd, riasgremoryfanart, riasgremorydxd, digitalart, riasgremorysexy, rias_gremory_high_school_dxd, animedrawing, digital, fanart, highschool, gremory",
     "x_hashtags": "#RiasGremory, #HighSchoolDxD, #FanArt",
-    "stash_id": 3469222302822768
+    "stash_id": 3469222302822768,
+    "failed": true,
+    "failed_at": "2026-12-26T12:38:09.238688+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00015_(1).png",
