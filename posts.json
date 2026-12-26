@@ -324,7 +324,10 @@
     "booru_tags": "palutena kid_icarus 1girl green_hair green_eyes long_hair large_breasts hair_ornament circlet bangles armlet Fluffy_white_bikini fluffy_white_wrist_bands white_choker micro_bikini fur_bikini white_thighhighs skindentation highleg_panties red_hair_ribbon nervous_smile nervous_sweating parted_lips contrapposto looking_at_viewer blush head_tilt double_v v_over_eyes wavy_mouth love_hotel condom_wrapper hitachi_magic_wand_on_bed pink_dildo dutch_angle",
     "da_tags": "kidicarus, kidicarusuprising, kid_icarus, palutena, nintendo, fanart, kid_icarus_uprising, nintendofanart, pit, kidicarusfanart, smashbrosultimate, supersmashbros, anime, palutenakidicarus, kidicaruspalutena, kidicaruspit, goddess, smashbros, kid, angel",
     "x_hashtags": "#Palutena, #KidIcarus, #FanArt",
-    "stash_id": 1953725834618784
+    "stash_id": 1953725834618784,
+    "failed": true,
+    "failed_at": "2026-12-26T19:38:22.175414+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00017_(1).png",
