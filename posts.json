@@ -354,7 +354,10 @@
     "booru_tags": "ann_possible 1girl kim_possible large_breasts orange_hair blue_eyes short_hair mature_female completely_nude naked nipples pussy 1boy cowgirl_position girl_on_top vaginal sex hetero leaning_forward motion_lines penis full_body straddling french_kiss kiss blush looking_at_viewer heavy_blush",
     "da_tags": "kimpossible, kim_possible, kimpossiblefanart, disney, kimpossibledisney, ann_possible, fanart, annpossible, kim, digitalartwork, disneyfanart, fanartdigital, disneychannel, digitalart, kimpossibledisneychannel, digitalillustration, shego, shegokimpossible, possible, shego_kim_possible",
     "x_hashtags": "#AnnPossible, #KimPossible, #FanArt",
-    "stash_id": 2425374774538104
+    "stash_id": 2425374774538104,
+    "failed": true,
+    "failed_at": "2026-12-27T13:38:20.821607+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00018_(1).png",
