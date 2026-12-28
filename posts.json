@@ -429,7 +429,10 @@
     "booru_tags": "meimei_(kusuriya_no_hitorigoto) kusuriya_no_hitorigoto 1girl purple_hair green_eyes ponytail mole_under_eye hair_flower earrings lipstick thighhighs completely_nude naked nipples crawling all_fours on_floor full_body looking_at_viewer arm_support hanging_breasts arched_back smile blush solo",
     "da_tags": "meimei, the_apothecary_diaries, jujutsukaisen, fanart, anime, theapothecarydiaries, maomao, meimeijujutsukaisen, jujutsukaisenfanart, maomaotheapothecarydiaries, animefanart, animegirl, digitalart, jjk, jinshi, maomao_fanart, fanartdigital, animedrawing, maomaofanart, meimeifanart",
     "x_hashtags": "#MeiMei, #ApothecaryDiaries, #FanArt",
-    "stash_id": 6166366961569322
+    "stash_id": 6166366961569322,
+    "failed": true,
+    "failed_at": "2026-12-28T17:38:10.626370+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00283_(1).png",
