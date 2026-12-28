@@ -384,7 +384,10 @@
     "booru_tags": "zero_two_(darling_in_the_franxx) darling_in_the_franxx 1girl large_breasts pink_hair green_eyes long_hair bangs blunt_bangs horn red_horns playboy_bunny black_long_sleeves black_garter_straps detached_collar black_bowtie rabbit_ears black_nails black_thighhighs from_below sitting_on_desk crossed_legs head_tilt light_smile blush open_mouth",
     "da_tags": "darlinginthefranxx, darling_in_the_franxx, zerotwo, zero_two, zero_twodarlinginthefranxx, darlinginthefraxxzerotwo, anime, zerotwofanart, fanart, zerotwodarlinginthefranxx, 002, darling, animegirl, fanartdigital, darling_in_the_franxx_002, animemangagirl, digitalart, manga, pinkhair, franxx",
     "x_hashtags": "#ZeroTwo, #DarlingInTheFranxx, #FanArt",
-    "stash_id": 3554846267043596
+    "stash_id": 3554846267043596,
+    "failed": true,
+    "failed_at": "2026-12-28T12:08:08.186989+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00280_(1).png",
