@@ -414,7 +414,10 @@
     "booru_tags": "maddie_fenton danny_phantom 1girl short_hair bob_cut blunt_bangs purple_eyes large_breasts mature_female lipstick completely_nude naked nipples thighhighs top-down_bottom-up jack-o_challenge ass_up breast_press looking_at_viewer facing_viewer smile blush solo",
     "da_tags": "dannyphantom, danny_phantom, nickelodeon, dannyphantomfanart, dannyfenton, nickelodeonfanart, fanart, maddie_fenton, maddiefenton, fanartdigital, nicktoons, danny_fenton, nickelodeoncartoon, ghost, dannyphantomfenton, digitalart, cartoon, butchhartman, nicktoonsfanart, maddiefentondannyphantom",
     "x_hashtags": "#MaddieFenton, #DannyPhantom, #FanArt",
-    "stash_id": 1306816660684338
+    "stash_id": 1306816660684338,
+    "failed": true,
+    "failed_at": "2026-12-28T17:08:06.772322+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00021_(1).png",
