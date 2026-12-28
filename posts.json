@@ -369,7 +369,10 @@
     "booru_tags": "samui naruto naruto_(series) naruto_shippuden 1girl large_breasts grey_eyes short_hair blonde_hair bangs bikini leaf_bikini one_breast_out nipples nipple_slip nipple_play undressing panty_pull standing leg_up standing_split standing_on_one_leg peace_sign hand_up smile blush closed_eyes clenched_teeth solo",
     "da_tags": "naruto, narutoshippuden, narutouzumaki, samui, anime, fanart, samuinaruto, sakura, sasuke, boruto, animefanart, narutofanart, manga, sakuraharuno, uzumakinaruto, kakashi, kakashihatake, kunoichi, ninja, shippuden",
     "x_hashtags": "#Samui, #Naruto, #FanArt",
-    "stash_id": 6705277577427557
+    "stash_id": 6705277577427557,
+    "failed": true,
+    "failed_at": "2026-12-28T09:37:59.191006+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00019_(1).png",
