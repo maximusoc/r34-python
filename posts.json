@@ -444,7 +444,10 @@
     "booru_tags": "misty_(pokemon) pokemon nintendo 1girl orange_hair green_eyes short_hair side_ponytail bridal_lingerie white_lace white_bra garter_belt veil fishnet_thighhighs bottomless pussy spread_anus spreading_own_anus hands_on_own_ass spread_ass from_behind ass ass_focus anus looking_back squatting spread_legs full_body ass_ripple blush embarrassed looking_to_the_side solo",
     "da_tags": "pokemon, pokemonfanart, misty, pokemontrainer, mistypokemon, fanart, pokemonnintendo, mistykasumi, anime, kasumi, cute, digitalart, photoshop, pokemongo, pocketmonsters, water, illustration, nintendo, psyduck, patreon",
     "x_hashtags": "#Misty, #Pokemon, #FanArt",
-    "stash_id": 3957668367851764
+    "stash_id": 3957668367851764,
+    "failed": true,
+    "failed_at": "2026-12-28T20:08:10.248515+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00022_(1).png",
