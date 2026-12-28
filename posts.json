@@ -399,7 +399,10 @@
     "booru_tags": "kuchiki_rukia bleach rukia_kuchiki black_hair purple_eyes small_breasts short_hair hair_between_eyes bridal_lingerie white_lace white_bra white_panties garter_belt white_thighhighs veil panties_aside clothes_aside pussy 1girl 3boys triple_penetration multiple_boys group_sex gangbang hetero vaginal anal fellatio oral sex penis testicles faceless_male lying on_back spread_legs full_body trembling sweat smile blush closed_eyes",
     "da_tags": "bleach, bleachfanart, rukiakuchiki, rukia, rukia_kuchiki, bleachanime, rukiakuchikibleach, anime, fanart, bleach_fanart, bleachgirls, rukiakuchikifanart, bleachmanga, animegirl, rukiafanart, kuchikirukia, animefanart, kuchiki, animedrawing, rukiableach",
     "x_hashtags": "#RukiaKuchiki, #Bleach, #FanArt",
-    "stash_id": 3468754210088581
+    "stash_id": 3468754210088581,
+    "failed": true,
+    "failed_at": "2026-12-28T15:38:03.222227+00:00",
+    "error": "WaitElementTimeout: Timed out after 15s waiting for element (by=css, value='input[type=\"file\"][name=\"upload\"]')"
   },
   {
     "filename": "ComfyUI_upscale_00020_(1).png",
