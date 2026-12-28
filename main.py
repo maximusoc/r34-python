@@ -312,6 +312,47 @@ async def load_upload_page(tab):
     )
 
 
+# ---------- diagnostics ----------
+# Snapshot of the upload form right before submit: every field (hidden ones too),
+# the attached file, and any Cloudflare Turnstile token. Values are truncated.
+_FORM_STATE_JS = """
+return JSON.stringify((() => {
+  const fileInput = document.querySelector('input[type="file"][name="upload"]');
+  const form = fileInput ? fileInput.form : document.querySelector('form');
+  if (!form) return {error: 'no form found'};
+  const fields = [...form.elements].filter(e => e.name).map(e => {
+    const o = {name: e.name, type: e.type, tag: e.tagName.toLowerCase()};
+    if (e.type === 'file') {
+      o.files = [...(e.files || [])].map(f => ({name: f.name, size: f.size, type: f.type}));
+    } else if (e.type === 'radio' || e.type === 'checkbox') {
+      o.checked = e.checked; o.value = e.value;
+    } else {
+      o.len = (e.value || '').length; o.value = (e.value || '').slice(0, 40);
+    }
+    return o;
+  });
+  return {
+    action: form.action, method: form.method, enctype: form.enctype,
+    onsubmit: form.getAttribute('onsubmit'),
+    fields,
+    turnstile_widgets: document.querySelectorAll('.cf-turnstile, iframe[src*="challenges.cloudflare.com"]').length,
+    scripts: [...document.scripts].map(s => s.src).filter(Boolean),
+  };
+})());
+"""
+
+
+async def dump_form_state(tab, name: str):
+    try:
+        raw = await tab.execute_script(_FORM_STATE_JS)
+        state = json.loads(raw["result"]["result"]["value"])
+        DEBUG_DIR.mkdir(exist_ok=True)
+        (DEBUG_DIR / f"form_{name}.json").write_text(json.dumps(state, indent=2), encoding="utf-8")
+        log.info("Form state before submit: %s", json.dumps(state)[:2000])
+    except Exception as e:  # noqa
+        log.warning("Form state dump failed: %s", e)
+
+
 # ---------- upload ----------
 async def upload_post(tab, post: dict, image_path: Path) -> bool:
     # is_sfw: true -> "questionable", false -> "explicit"
@@ -353,13 +394,21 @@ async def upload_post(tab, post: dict, image_path: Path) -> bool:
     if not all(t in typed for t in REQUIRED_TAGS):
         raise ValueError(f"Refusing to submit: required tags {REQUIRED_TAGS} missing")
 
+    await dump_form_state(tab, image_path.stem)
+
     submit = await tab.query(SEL["submit"], timeout=10)
     await submit.click()
     await human_pause(4, 7)
 
     url = await tab.current_url()
-    html = (await tab.page_source()).lower()
-    if "s=view" in url or "image added" in html:
+    raw_html = await tab.page_source()
+    try:
+        DEBUG_DIR.mkdir(exist_ok=True)
+        (DEBUG_DIR / f"response_{image_path.stem}.html").write_text(raw_html, encoding="utf-8")
+    except Exception as e:  # noqa
+        log.warning("Could not save response HTML: %s", e)
+    html = raw_html.lower()
+    if "s=view" in url or "image added" in html or "Uploaded." in html:
         log.info("Upload accepted. URL=%s", url)
         return True
     if "already exists" in html or "error" in html:
