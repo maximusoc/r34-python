@@ -361,7 +361,10 @@ async def upload_post(tab, post: dict, image_path: Path) -> bool:
 
     await load_upload_page(tab)
 
-    file_input = await tab.query(SEL["file"], timeout=15)
+    file_input = await tab.query(SEL["file"], timeout=15, raise_exc=False)
+    if not file_input:
+        await snap(tab, f"upload_blocked_{image_path.stem}")
+        raise RuntimeError("Upload form not shown (likely Cloudflare challenge). Check debug/upload_blocked_*.png")
     await file_input.set_input_files(str(image_path.resolve()))
     await human_pause()
 
@@ -408,7 +411,8 @@ async def upload_post(tab, post: dict, image_path: Path) -> bool:
     except Exception as e:  # noqa
         log.warning("Could not save response HTML: %s", e)
     html = raw_html.lower()
-    if "s=view" in url or "image added" in html or "Uploaded." in html:
+    # Include the filename: the page's own script always contains "Uploaded."
+    if "s=view" in url or "image added" in html or f"{image_path.name}”: uploaded.".lower() in html:
         log.info("Upload accepted. URL=%s", url)
         return True
     if "already exists" in html or "error" in html:
