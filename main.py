@@ -459,6 +459,8 @@ async def main():
     downloaded_files = []
     attempted = 0
 
+    options = ChromiumOptions()
+    options.start_timeout = 60  # Chrome's cold start on GitHub runners can exceed the default 10s
     async with Chrome() as browser:
         tab = await browser.start()
         await load_state(browser, tab)
