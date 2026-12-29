@@ -19,7 +19,7 @@ async def main():
     async with Chrome() as browser:
         tab = await browser.start()
         async with tab.expect_cloudflare_turnstile():
-            await tab.goto('https://rule34.xxx/index.php?page=account&s=login&code=00')
+            await tab.go_to('https://rule34.xxx/index.php?page=account&s=login&code=00')
         await snap(tab, "login_page")
 
         user_input = await tab.find(tag_name='input', name='user')
