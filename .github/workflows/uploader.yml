@@ -64,12 +64,12 @@ jobs:
           GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
         run: xvfb-run --auto-servernum --server-args="-screen 0 1366x843x24" python main.py
 
-      - name: Save session state
-        if: always() && hashFiles('storageState.json') != ''
-        uses: actions/cache/save@v4
-        with:
-          path: storageState.json
-          key: r34-session-${{ github.run_id }}
+      #- name: Save session state
+      #  if: always() && hashFiles('storageState.json') != ''
+      #  uses: actions/cache/save@v4
+      #  with:
+      #    path: storageState.json
+      #    key: r34-session-${{ github.run_id }}
 
       - name: Commit updated queue
         if: always()
