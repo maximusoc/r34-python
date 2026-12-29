@@ -68,6 +68,9 @@ async def is_logged_in(tab) -> bool:
         # Attempt pydoll's built-in Cloudflare Turnstile clicker if available
         async with tab.expect_cloudflare_turnstile(time_to_wait_captcha=15):
             await tab.go_to(UPLOAD_URL)
+            
+        async with tab.expect_cloudflare_turnstile(time_to_wait_captcha=15):
+            await tab.go_to(UPLOAD_URL)
         await snap(tab, "checking login")
     except AttributeError:
         print("Error: is_logged_in function")
