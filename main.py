@@ -2,6 +2,8 @@ import asyncio
 import json
 import logging
 import os
+import sys
+import random
 
 from pathlib import Path
 
@@ -115,7 +117,7 @@ async def main():
     async with Chrome() as browser:
         tab = await browser.start()
         await load_state(browser, tab)
-        print(is_logged_in(tab))
+        print(await is_logged_in(tab))
 
 if __name__ == "__main__":
     try:
