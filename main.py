@@ -66,10 +66,10 @@ def pending(posts: list[dict]) -> list[dict]:
 async def is_logged_in(tab) -> bool:
     try:
         # Attempt pydoll's built-in Cloudflare Turnstile clicker if available
-        async with tab.expect_cloudflare_turnstile(time_to_wait_captcha=15):
+        async with tab.expect_cloudflare_turnstile(time_to_wait_captcha=30):
             await tab.go_to(UPLOAD_URL)
             
-        async with tab.expect_cloudflare_turnstile(time_to_wait_captcha=15):
+        async with tab.expect_cloudflare_turnstile(time_to_wait_captcha=30):
             await tab.go_to(UPLOAD_URL)
         await snap(tab, "checking login")
     except AttributeError:
