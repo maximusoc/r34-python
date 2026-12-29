@@ -83,7 +83,7 @@ async def load_state(browser, tab) -> bool:
         if state.get("cookies"):
             await browser.set_cookies(state["cookies"])
         if state.get("localStorage"):
-            await with tab.expect_cloudflare_turnstile(time_to_wait_captcha=15):
+            async with tab.expect_cloudflare_turnstile(time_to_wait_captcha=15):
                 await tab.go_to(BASE)
             payload = json.dumps(state["localStorage"])
             await tab.execute_script(
