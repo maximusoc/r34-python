@@ -68,7 +68,7 @@ async def is_logged_in(tab) -> bool:
         # Attempt pydoll's built-in Cloudflare Turnstile clicker if available
         async with tab.expect_cloudflare_turnstile(time_to_wait_captcha=15):
             await tab.go_to(UPLOAD_URL)
-            await snap(tab, "checking login")
+        await snap(tab, "checking login")
     except AttributeError:
         print("Error: is_logged_in function")
         await tab.go_to(UPLOAD_URL)
@@ -88,6 +88,8 @@ async def load_state(browser, tab) -> bool:
         if state.get("localStorage"):
             async with tab.expect_cloudflare_turnstile(time_to_wait_captcha=15):
                 await tab.go_to(BASE)
+                
+            await snap(tab, "loading r34")
             payload = json.dumps(state["localStorage"])
             await tab.execute_script(
                 f"Object.entries({payload}).forEach(([k,v]) => localStorage.setItem(k,v));"
