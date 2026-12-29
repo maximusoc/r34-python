@@ -3,6 +3,7 @@ import os
 import sys
 from dotenv import load_dotenv
 from pydoll.playwright.async_api import async_playwright
+from pydoll.browser.chromium.chrome import Chrome
 from pathlib import Path
 
 load_dotenv()
@@ -15,22 +16,21 @@ async def snap(tab, name: str):
 
 async def main():
     
-    async with async_playwright() as p:
-        browser = await p.chromium.launch(headless=False)
-        page = await browser.new_page()
-        async with page.tab.expect_cloudflare_turnstile():
-            await page.goto('https://rule34.xxx/index.php?page=account&s=login&code=00')
-        await snap(page.tab, "login_page")
+    async with Chrome() as browser:
+        tab = await browser.start()
+        async with tab.expect_cloudflare_turnstile():
+            await tab.goto('https://rule34.xxx/index.php?page=account&s=login&code=00')
+        await snap(tab, "login_page")
 
-        user_input = await page.tab.find(tag_name='input', name='user')
+        user_input = await tab.find(tag_name='input', name='user')
         await user_input.type_text(os.environ["R34_USERNAME"], humanize=True)
-        pass_input = await page.tab.find(tag_name='input', name='pass')
+        pass_input = await tab.find(tag_name='input', name='pass')
         await pass_input.type_text(os.environ["R34_PASSWORD"], humanize=True)
 
-        submit = await page.tab.find(tag_name='input', type='submit')
+        submit = await tab.find(tag_name='input', type='submit')
         await submit.click(humanize=True)
 
-        await snap(page.tab, "after_login")
+        await snap(tab, "after_login")
 
 if __name__ == "__main__":
     try:
