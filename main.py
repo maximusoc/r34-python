@@ -53,7 +53,7 @@ async def snap(tab, name: str):
 
 
 def load_posts() -> list[dict]:
-    return json.load(POSTS_FILE.read_text(encoding="utf-8"))
+    return json.loads(POSTS_FILE.read_text(encoding="utf-8"))
 
 def pending(posts: list[dict]) -> list[dict]:
     """Only items that were never posted AND never failed. Failed items are never retried."""
